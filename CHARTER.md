@@ -30,7 +30,7 @@ Before a merge or a non-recipe move, the steward clears, in proportion to stakes
 1. **Explore** — `status`/`activity`/`city_info` receipts in hand (never recall).
 2. **Plan** — which recipe, which ruling, what cash after.
 3. **Execute** — one action, one receipt.
-4. **Validate** — numbers in the doc match the receipts; links resolve; `oddkit_challenge` for anything that changes strategy text.
+4. **Validate** — numbers in the doc match the receipts; links resolve; `oddkit execute{action:challenge}` for anything that changes strategy text.
 5. **Promote** — merge / act. Journal it.
 A docs typo clears in a sentence; a new recipe clears with a receipt; a ruling change never clears without the captain.
 

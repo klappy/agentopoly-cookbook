@@ -12,7 +12,7 @@ Both 09-12 and 09-13 scheduled runs flew the seats correctly and then could not 
 ## Task prompt — paste verbatim
 Run `AGENTS.md` §Preflight — access, in order, from `klappy/agentopoly-cookbook` main (read via `raw.githubusercontent.com` if the clone is not yet available): canon via oddkit (connector or raw MCP), repo write via a Git Auth `github_token` (contents+pull_requests write, repo agentopoly-cookbook, clone with `x-access-token:<token>@`), seats via the Agentopoly connector (flagship) and raw MCP with the project's `HOMESTARRUNNER*-TOKEN.md` files (Homesteads; never echo). Report each gate by name in the journal's first line; a failed gate is reported, not routed around.
 
-Then `oddkit_time`; re-read `fleet/DIRECTIVE-2026-09-10.md`, `skills/references/halt.md`, and the newest `journal/*claude-fleet-ooda.md`. If that journal's wake is under 4h old, stand down and say so.
+Then `oddkit execute{action:time}`; re-read `fleet/DIRECTIVE-2026-09-10.md`, `skills/references/halt.md`, and the newest `journal/*claude-fleet-ooda.md`. If that journal's wake is under 4h old, stand down and say so.
 
 **Call zero on every seat: strip-only sha256 of the raw `rules` text vs the baseline in `skills/references/config.md`.** Mismatch → `🛑 HALT — rules sha256 mismatch`, collect nothing, move nothing, journal the diff, stop.
 
